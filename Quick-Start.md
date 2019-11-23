@@ -1,13 +1,14 @@
 The following code is the base boilerplate needed to get a simulation running. This code can be found in the file "hello_ca.py":
 
-`
-    import pygame
-    from models.ca_models import Grid, Capture, Control
+```
 
-    SCREEN_SIZE = [800, 450]
-    CELL_SIZE = 10
-    BACKGROUND_COLOR = [0, 0, 0]
-    FRAMERATE = 14
+import pygame
+from models.ca_models import Grid, Capture, Control
+
+SCREEN_SIZE = [800, 450]
+CELL_SIZE = 10
+BACKGROUND_COLOR = [0, 0, 0]
+FRAMERATE = 14
 
 def main_loop():
     pygame.init()
@@ -31,4 +32,5 @@ def main_loop():
 
 if __name__ == '__main__':
     main_loop()
-`
+
+```
