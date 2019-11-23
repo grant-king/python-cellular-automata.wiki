@@ -7,7 +7,6 @@ from models.ca_models import Grid, Capture, Control
 
 SCREEN_SIZE = [800, 450]
 CELL_SIZE = 10
-BACKGROUND_COLOR = [0, 0, 0]
 FRAMERATE = 14
 
 def main_loop():
@@ -17,8 +16,7 @@ def main_loop():
     main_window = pygame.display.set_mode(SCREEN_SIZE)
     
     grid = Grid(CELL_SIZE, 'conway')
-    capture = Capture(grid)
-    control = Control(capture)
+    control = Control(grid)
     
     grid.random_seed()
     
