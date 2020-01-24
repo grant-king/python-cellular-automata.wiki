@@ -40,7 +40,7 @@ Add it below the custom events in the Control class defined in ca_models.py.
             #Define a variable and value for your custom event here, as above
 `
 
-Then add your custom handler method to the listen method of the Control class, after the other custom handler types.
+Then add your custom handler method call to the listen method of the Control class, after the conditional calls to the other custom handler types.
 
 `
 
@@ -66,4 +66,4 @@ Then add your custom handler method to the listen method of the Control class, a
   
 `
 
-Define your custom handler method after other handlers at end of class.
+Define your custom handler method after the other handlers at the end of this Control class.
