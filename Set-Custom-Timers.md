@@ -66,4 +66,4 @@ Then add your custom handler method to the listen method of the Control class, a
   
 `
 
-Finally Add custom handler method after other handlers at end of class.
+Define your custom handler method after other handlers at end of class.
