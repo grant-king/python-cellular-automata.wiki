@@ -39,3 +39,31 @@ Add it below the custom events in the Control class defined in ca_models.py.
             self.PERFSTATSEVENT = USEREVENT + 2
             #Define a variable and value for your custom event here, as above
 `
+
+Then add your custom handler method to the listen method of the Control class, after the other custom handler types.
+
+`
+
+    def listen(self):
+    #listen for button presses and refer to handlers
+        for event in self.events:
+            if event.type == KEYDOWN:
+                if event.key == K_l:
+                    self.load_state_handler()
+                if event.key == K_i:
+                    self.load_image_handler()
+                if event.key == K_r:
+                    self.change_ruleset_handler()
+                if event.key == K_s:
+                    self.save_image_handler()
+                if event.key == K_t:
+                    self.set_timer_handler()
+            if event.type == self.STATESHOTEVENT:
+                self.state_shot_handler()
+            if event.type == self.PERFSTATSEVENT:
+                self.performance_event_handler()
+
+  
+`
+
+Finally Add custom handler method after other handlers at end of class.
