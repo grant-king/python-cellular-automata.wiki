@@ -18,8 +18,6 @@ To set a timer, use the set_timer method of the StepClock helper class of the Co
     
     while control.running:
         grid.update()
-        pygame.display.set_caption(f'{grid.rule_set.name} step {grid.rule_set.run_ticks}')
-        pygame.display.flip()
     
     pygame.quit()
 
